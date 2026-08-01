@@ -15,38 +15,38 @@ Created on Sat Jul 11 16:29:40 2026
 
 # Amaliyot
 
-# class Shaxs:
-#     __odamlar_soni = 0
+class Shaxs:
+     __odamlar_soni = 0
     
-#     def __init__(self, ismi, familiyasi, passporti, karta_raqami, balansi, tyili):
-#         self.ism = ismi
-#         self.familiya = familiyasi
-#         self.passport = passporti
-#         self.tyil = tyili
-#         self.__karta_raqam = karta_raqami
-#         self.__balans = balansi
-#         Shaxs.__odamlar_soni += 1
+     def __init__(self, ismi, familiyasi, passporti, karta_raqami, balansi, tyili):
+         self.ism = ismi
+         self.familiya = familiyasi
+         self.passport = passporti
+         self.tyil = tyili
+         self.__karta_raqam = karta_raqami
+         self.__balans = balansi
+         Shaxs.__odamlar_soni += 1
         
-#     def get_age(self, joriy_yil):
-#         return joriy_yil - self.tyil
+     def get_age(self, joriy_yil):
+         return joriy_yil - self.tyil
    
-#     def set_karta_raqam(self, yangi_karta_raqami):
-#         self.__karta_raqam = yangi_karta_raqami
+     def set_karta_raqam(self, yangi_karta_raqami):
+         self.__karta_raqam = yangi_karta_raqami
     
-#     def get_karta_raqam(self):
-#         return self.__karta_raqam
+     def get_karta_raqam(self):
+         return self.__karta_raqam
     
-#     def get_balans(self):
-#         return self.__balans
+     def get_balans(self):
+         return self.__balans
     
-#     def get_info(self):
-#         info = f"{self.ism} {self.familiya}"
-#         info += f"Passport: {self.passport}, {self.tyil}-yilda tug'ilgan"
-#         return info
+     def get_info(self):
+         info = f"{self.ism} {self.familiya}"
+         info += f"Passport: {self.passport}, {self.tyil}-yilda tug'ilgan"
+         return info
     
-#     @classmethod
-#     def get_odamlar_soni(cls):
-#         return cls.__odamlar_soni
+     @classmethod
+     def get_odamlar_soni(cls):
+         return cls.__odamlar_soni
 
 # class Talaba(Shaxs):
 #     __talabalar_soni = 0
